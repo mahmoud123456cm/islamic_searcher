@@ -119,7 +119,7 @@ class MainActivity : BaseActivity() {
                     if (CatalogStore.ageDays(applicationContext) > 14) {
                         try {
                             CatalogStore.download(applicationContext) { }
-                        } catch (_: Exception) {
+                        } catch (ignored: Exception) {
                         }
                     }
                 } else {
